@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-145919-F1BC-RainbowProgressionsInBalancedColoringsModuloLargePrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "83357f7f2db5b0d31f42ea1f4be87e88ffc08fb1fbe4a0adc395a75d95487729",
+      "source": {
+        "revision": "ff929ef44ccd1b3140ace83c45891650910fae1d",
+        "path": "README.md",
+        "sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6",
+        "authors": [
+          "David Conlon"
+        ],
+        "locator": "Open Problem Garden, node 478, Problem",
+        "prior_credit": "David Conlon posed the question in his paper on rainbow solutions of linear equations. Open Problem Garden credits him for this entry."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a threshold such that for every prime $p$ above it, every four-coloring of $\\mathbb{Z}_p$ with each color used either $\\lfloor p/4\\rfloor$ or $\\lceil p/4\\rceil$ times contains four terms $a,a+d,a+2d,a+3d$ of pairwise distinct colors?",
+          "title": "Rainbow progressions of length four in balanced colorings modulo large primes",
+          "value": "Both the cyclic arithmetic and nearly equal class sizes matter. A solution must handle every sufficiently large prime or supply counterexamples at arbitrarily large primes."
+        },
+        "zh": {
+          "statement": "是否存在一个阈值，使每个超过该阈值的素数 $p$ 都满足以下性质？若将 $\\mathbb{Z}_p$ 四染色，每色出现 $\\lfloor p/4\\rfloor$ 或 $\\lceil p/4\\rceil$ 次，则存在颜色两两不同的四项 $a,a+d,a+2d,a+3d$。",
+          "title": "大素数模近等量四染色中的全异色四项等差数列",
+          "value": "需要同时满足循环群运算和四类近等量两项条件。肯定解答要覆盖所有充分大的素数，否定解答需给出任意大的素数反例。"
+        }
+      }
+    }
+  }
 }
