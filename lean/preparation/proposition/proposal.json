@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "for $ p $ a large prime",
+      "id": "prime",
+      "lean_fragment": "∃ N : ℕ, 5 ≤ N ∧ ∀ p : ℕ, N ≤ p → Nat.Prime p →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "4-colorings",
+      "id": "palette",
+      "lean_fragment": "∀ c : ℕ → Fin 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "each of the color classes",
+      "id": "size",
+      "lean_fragment": "((Finset.range p).filter (fun x => c x = b)).card",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ \\lfloor p/4\\rfloor $ or $ \\lceil p/4\\rceil $",
+      "id": "balance",
+      "lean_fragment": "s = p / 4 ∨ s = (p + 3) / 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ AP(4) $",
+      "id": "length",
+      "lean_fragment": "∀ i j : ℕ, i < j → j < 4 →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ \\mathbb{Z}_{p} $",
+      "id": "cyclic",
+      "lean_fragment": "c ((a + i * d) % n) ≠ c ((a + j * d) % n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "always contain a rainbow",
+      "id": "rainbow",
+      "lean_fragment": "gardenRainbow478 p c",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-ff929ef44ccd1b3140ace83c45891650910fae1d",
+  "reading": {
+    "en": {
+      "contribution": "Both the cyclic arithmetic and nearly equal class sizes matter. A solution must handle every sufficiently large prime or supply counterexamples at arbitrarily large primes.",
+      "credit": "David Conlon posed the question in his paper on rainbow solutions of linear equations. Open Problem Garden credits him for this entry.",
+      "motivation": "Moduli divisible by twenty-four admit balanced counterexamples. A prime modulus removes the quotient map that produces those examples.",
+      "statement": "Is there a threshold such that for every prime $p$ above it, every four-coloring of $\\mathbb{Z}_p$ with each color used either $\\lfloor p/4\\rfloor$ or $\\lceil p/4\\rceil$ times contains four terms $a,a+d,a+2d,a+3d$ of pairwise distinct colors?",
+      "title": "Rainbow progressions of length four in balanced colorings modulo large primes"
+    },
+    "zh": {
+      "contribution": "需要同时满足循环群运算和四类近等量两项条件。肯定解答要覆盖所有充分大的素数，否定解答需给出任意大的素数反例。",
+      "credit": "David Conlon 在研究线性方程全异色解的论文中提出本题。Open Problem Garden 将此问归于他。",
+      "motivation": "模数能被二十四整除时有等量染色反例。素数模下无法再用同一个商映射搬运这些反例。",
+      "statement": "是否存在一个阈值，使每个超过该阈值的素数 $p$ 都满足以下性质？若将 $\\mathbb{Z}_p$ 四染色，每色出现 $\\lfloor p/4\\rfloor$ 或 $\\lceil p/4\\rceil$ 次，则存在颜色两两不同的四项 $a,a+d,a+2d,a+3d$。",
+      "title": "大素数模近等量四染色中的全异色四项等差数列"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-145919-F1BC-RainbowProgressionsInBalancedColoringsModuloLargePrimes",
+  "review_scope": {
+    "boundary_cases": "The threshold can be increased to five. Every nonzero step then has order at least five. The two rounded sizes differ by one and their permitted multiplicities are forced by the total.",
+    "correspondence": {
+      "conclusion": "Every allowed coloring must admit a start and a nonzero step yielding a rainbow progression.",
+      "correspondence": "A cyclic coloring extends arbitrarily outside the representative range. Every occurrence of a color is either counted in that range or evaluated on a reduced residue. Thus restriction gives the inverse translation for all relevant entries.",
+      "definitions": "The color class size is the cardinality of a filtered range. Reducing each term modulo the modulus permits the progression to wrap. Comparing each earlier index with each later index checks all six color pairs.",
+      "hypotheses": "The threshold precedes the prime and coloring. Natural division by four gives the floor and adding three before division gives the ceiling.",
+      "reviewer": "site-review-wsXyZ6jWdE5GaJLmBZm0I4_NNiZdJ6rVwB4NQMr8DLY",
+      "scope": "The problem concerns all sufficiently large primes. The discussion gives a separate existence result on composite moduli.",
+      "source_statement": "Is there a threshold such that for every prime $p$ above it, every four-coloring of $\\mathbb{Z}_p$ with each color used either $\\lfloor p/4\\rfloor$ or $\\lceil p/4\\rceil$ times contains four terms $a,a+d,a+2d,a+3d$ of pairwise distinct colors?"
+    },
+    "dependencies": "The target uses standard natural number arithmetic and finite set counting. Nat.Prime specifies prime moduli.",
+    "domains": "Representatives run from zero through the modulus minus one. A coloring has values in Fin 4. All progression indices are below four.",
+    "nonvacuity": "A balanced coloring exists for every prime. Assign each representative its remainder modulo four and use the progression starting at zero with step one as an example with four colors.",
+    "preparer": "site-publication-ff929ef44ccd1b3140ace83c45891650910fae1d",
+    "reviewer": "site-review-wsXyZ6jWdE5GaJLmBZm0I4_NNiZdJ6rVwB4NQMr8DLY",
+    "source_sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6",
+    "target_digest": "83357f7f2db5b0d31f42ea1f4be87e88ffc08fb1fbe4a0adc395a75d95487729"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David Conlon"
+    ],
+    "locator": "Open Problem Garden, node 478, Problem",
+    "path": "README.md",
+    "prior_credit": "David Conlon posed the question in his paper on rainbow solutions of linear equations. Open Problem Garden credits him for this entry.",
+    "revision": "ff929ef44ccd1b3140ace83c45891650910fae1d",
+    "sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6"
+  },
+  "source_digest": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6",
+  "sources": {
+    "README.md": {
+      "sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Card\nimport Mathlib.Data.Finset.Range\nimport Mathlib.Data.Nat.Prime.Basic\n\ndef gardenRainbow478 (n : ℕ) (c : ℕ → Fin 4) : Prop :=\n  ∃ a d : ℕ, a < n ∧ 0 < d ∧ d < n ∧\n    ∀ i j : ℕ, i < j → j < 4 →\n      c ((a + i * d) % n) ≠ c ((a + j * d) % n)\n\ndef wishpool_target_prop : Prop :=\n  ∃ N : ℕ, 5 ≤ N ∧ ∀ p : ℕ, N ≤ p → Nat.Prime p →\n    ∀ c : ℕ → Fin 4,\n      (∀ b : Fin 4, let s := ((Finset.range p).filter (fun x => c x = b)).card\n                    s = p / 4 ∨ s = (p + 3) / 4) →\n      gardenRainbow478 p c\n",
+    "state": "preparing",
+    "target_digest": "83357f7f2db5b0d31f42ea1f4be87e88ffc08fb1fbe4a0adc395a75d95487729"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "把阈值提高到至少五只排除有限个小素数，可在原阈值上取最大值。",
+      "clause": "prime",
+      "conclusion": "每个符合限制的模数都要满足相同的染色蕴含式。",
+      "definitions": "模数用自然数，素性由自然数的标准素数谓词判定。",
+      "dependencies": "自然数次序和素性即可表达充分大素数的范围。",
+      "hypotheses": "只在模数达到下限且确为素数时要求之后的结论。",
+      "nonvacuity": "素数无上界，任何有限阈值之上都仍有合格模数。",
+      "quantifiers": "存在一个共同阈值，随后全称量化达到阈值的所有素数。",
+      "scope_and_credit": "问题行的充分大素数对应原始论文第九页问题六。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "即使两个函数在代表范围以外不同，计数与见证也相同。",
+      "clause": "palette",
+      "conclusion": "每个平衡着色均须产生一个数列见证，颜色顺序不预先指定。",
+      "definitions": "四个颜色用零到三编号，余数取自然数代表。",
+      "dependencies": "四元有限类型区分四种标签，不需要颜色上的运算。",
+      "hypotheses": "计数和取色都只访问从零到模数减一的代表。",
+      "nonvacuity": "任何剩余类着色均能在范围外填入零色得到这样的函数。",
+      "quantifiers": "对每个素数都检查从自然数到四元有限类型的所有函数。",
+      "scope_and_credit": "保留问题行指定的四种颜色，未放宽为任意颜色数。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零是有效代表，模数本身被范围排除以免重复计算。",
+      "clause": "size",
+      "conclusion": "每个颜色得到一个基数，用于紧接的两项取整条件。",
+      "definitions": "在小于素数的自然数范围里筛出颜色相同的代表并取基数。",
+      "dependencies": "有限集合筛选与基数保证每个代表至多计算一次。",
+      "hypotheses": "只计一个完整周期，不要求函数在全体自然数上周期性。",
+      "nonvacuity": "按代表除以四的余数着色，各个类都能分到至少一个代表。",
+      "quantifiers": "每一个颜色标签都分别量化并独立计算出现次数。",
+      "scope_and_credit": "对应存档中每个颜色类的大小，未代换成各类平均值。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "模数五时大小为一或二，模数七时有三个大小为二的类。",
+      "clause": "balance",
+      "conclusion": "颜色类只有相邻两种可能大小，恰好表达近等量条件。",
+      "definitions": "自然数除法取下整，分子增加三后除四恰得上整。",
+      "dependencies": "整数商余分解给出两个计数公式，不用实数舍入近似。",
+      "hypotheses": "四类大小总和等于素数，所以较大类数固定为除四余数。",
+      "nonvacuity": "循环分配四个标签能同时实现两种取整要求。",
+      "quantifiers": "每个颜色可分别选择向下或向上取整所得的大小。",
+      "scope_and_credit": "两种取整均见原始论文问题六及存档题目公式。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零与三这一对包含在内，第四号下标不会进入比较。",
+      "clause": "length",
+      "conclusion": "六个无序位置对的颜色不等共同保证四项全异。",
+      "definitions": "四个位置分别对应起点加零、一、二、三倍公差。",
+      "dependencies": "自然数下标的线性次序保证每对只需比较一个方向。",
+      "hypotheses": "第一个下标小于第二个且后者小于四保证两者都合法。",
+      "nonvacuity": "从零开始公差为一时，在所有允许的素数下四项互异。",
+      "quantifiers": "所有由零至三中严格递增的两下标构成的对都要比较。",
+      "scope_and_credit": "长度四与题面相同，不会只检查相邻项或三项子列。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "模五从四以一递增时得到四、零、一、二这四个代表。",
+      "clause": "cyclic",
+      "conclusion": "即使跨过模数，四个代表仍按同一公差产生。",
+      "definitions": "每个线性项先取模再代入着色函数，体现循环群加法。",
+      "dependencies": "模运算将每项送回计数时使用的同一个代表范围。",
+      "hypotheses": "公差非零，起点允许为零，不增加直线区间的端点限制。",
+      "nonvacuity": "每个非零剩余类都有唯一正且小于模数的代表。",
+      "quantifiers": "起点和公差都在当前模数以内选择，公差另需为正。",
+      "scope_and_credit": "原问题的群是素数阶循环群，区间上的结果不足以替代。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若任意位置重复，确定性取色会否定该对的不等式。",
+      "clause": "rainbow",
+      "conclusion": "找到一个满足六个不等式的四项数列即可实现结论。",
+      "definitions": "全异色的含义正是四个颜色值两两不同。",
+      "dependencies": "使用已核对的模等差数列谓词，不假定存在任何额外结构。",
+      "hypotheses": "对满足两项计数限制的每种四色函数提出存在性要求。",
+      "nonvacuity": "按模四分色时零到三本身就给出一条全异色数列。",
+      "quantifiers": "先固定模数和染色，再存在量化起点与公差。",
+      "scope_and_credit": "题面要求每个平衡着色都有见证，未声称每个数列均全异色。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "026286853e50fcad97aba5c85bae6b5e8261fade27adcb9305b4dfd97691b24a",
+  "repository": "lean4human/L4H-20261215-145919-F1BC-RainbowProgressionsInBalancedColoringsModuloLargePrimes",
+  "reviewer_operation": "site-review-wsXyZ6jWdE5GaJLmBZm0I4_NNiZdJ6rVwB4NQMr8DLY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原条目问题行只对充分大素数的循环群要求四色近等量，结论是存在四项全异色等差数列。逐字核对替代文本、两种语言、定义和原论文问题六，阈值和模运算都保留了原始范围。",
+  "source_digest": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6",
+  "target_id": "proposition"
+}
