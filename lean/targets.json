@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "83357f7f2db5b0d31f42ea1f4be87e88ffc08fb1fbe4a0adc395a75d95487729",
-      "source": {
-        "revision": "ff929ef44ccd1b3140ace83c45891650910fae1d",
-        "path": "README.md",
-        "sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6",
-        "authors": [
-          "David Conlon"
-        ],
-        "locator": "Open Problem Garden, node 478, Problem",
-        "prior_credit": "David Conlon posed the question in his paper on rainbow solutions of linear equations. Open Problem Garden credits him for this entry."
-      },
       "reading": {
         "en": {
           "statement": "Is there a threshold such that for every prime $p$ above it, every four-coloring of $\\mathbb{Z}_p$ with each color used either $\\lfloor p/4\\rfloor$ or $\\lceil p/4\\rceil$ times contains four terms $a,a+d,a+2d,a+3d$ of pairwise distinct colors?",
@@ -35,7 +23,43 @@
           "title": "大素数模近等量四染色中的全异色四项等差数列",
           "value": "需要同时满足循环群运算和四类近等量两项条件。肯定解答要覆盖所有充分大的素数，否定解答需给出任意大的素数反例。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The threshold can be increased to five. Every nonzero step then has order at least five. The two rounded sizes differ by one and their permitted multiplicities are forced by the total.",
+        "correspondence": {
+          "conclusion": "Every allowed coloring must admit a start and a nonzero step yielding a rainbow progression.",
+          "correspondence": "A cyclic coloring extends arbitrarily outside the representative range. Every occurrence of a color is either counted in that range or evaluated on a reduced residue. Thus restriction gives the inverse translation for all relevant entries.",
+          "definitions": "The color class size is the cardinality of a filtered range. Reducing each term modulo the modulus permits the progression to wrap. Comparing each earlier index with each later index checks all six color pairs.",
+          "hypotheses": "The threshold precedes the prime and coloring. Natural division by four gives the floor and adding three before division gives the ceiling.",
+          "reviewer": "site-review-wsXyZ6jWdE5GaJLmBZm0I4_NNiZdJ6rVwB4NQMr8DLY",
+          "scope": "The problem concerns all sufficiently large primes. The discussion gives a separate existence result on composite moduli.",
+          "source_statement": "Is there a threshold such that for every prime $p$ above it, every four-coloring of $\\mathbb{Z}_p$ with each color used either $\\lfloor p/4\\rfloor$ or $\\lceil p/4\\rceil$ times contains four terms $a,a+d,a+2d,a+3d$ of pairwise distinct colors?"
+        },
+        "dependencies": "The target uses standard natural number arithmetic and finite set counting. Nat.Prime specifies prime moduli.",
+        "domains": "Representatives run from zero through the modulus minus one. A coloring has values in Fin 4. All progression indices are below four.",
+        "evidence": {
+          "audit_sha256": "d882385f1d3d628ea1c6469738d84fefb30f9fc1d5b15b958d6fb65ba89ee99f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "026286853e50fcad97aba5c85bae6b5e8261fade27adcb9305b4dfd97691b24a"
+        },
+        "nonvacuity": "A balanced coloring exists for every prime. Assign each representative its remainder modulo four and use the progression starting at zero with step one as an example with four colors.",
+        "preparer": "site-publication-ff929ef44ccd1b3140ace83c45891650910fae1d",
+        "reviewer": "site-review-wsXyZ6jWdE5GaJLmBZm0I4_NNiZdJ6rVwB4NQMr8DLY",
+        "source_sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6",
+        "target_digest": "83357f7f2db5b0d31f42ea1f4be87e88ffc08fb1fbe4a0adc395a75d95487729"
+      },
+      "source": {
+        "authors": [
+          "David Conlon"
+        ],
+        "locator": "Open Problem Garden, node 478, Problem",
+        "path": "README.md",
+        "prior_credit": "David Conlon posed the question in his paper on rainbow solutions of linear equations. Open Problem Garden credits him for this entry.",
+        "revision": "ff929ef44ccd1b3140ace83c45891650910fae1d",
+        "sha256": "683090c7ab7c2f5ef240fb5278f00799374b70bd1fdfd1be96b2ae692ddb2fc6"
+      },
+      "state": "ready",
+      "target_digest": "83357f7f2db5b0d31f42ea1f4be87e88ffc08fb1fbe4a0adc395a75d95487729"
     }
   }
 }
